@@ -1,3 +1,14 @@
+<?php
+session_start();
+
+// 登出功能處理
+if (isset($_GET['logout'])) {
+    session_destroy();
+    header("Location: login.php");
+    exit;
+}
+?>
+
 <?php include('header.php'); ?>
 
 <h1>歡迎來到活動報名系統</h1>

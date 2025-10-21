@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* 導覽列 */
+nav {
+    background-color: #1a3673;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* 底部 */
+footer {
+    background-color: #1a3673;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
